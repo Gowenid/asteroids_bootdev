@@ -24,6 +24,7 @@ Screen height: {SCREEN_HEIGHT}
                 return
 
         screen.fill("black")
+        player_sprite.update(dt)
         player_sprite.draw(screen)
         pygame.display.flip()
 
